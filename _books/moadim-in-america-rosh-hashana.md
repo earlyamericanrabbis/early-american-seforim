@@ -9,7 +9,7 @@ printed: "South Bend, Indiana, 2026"
 year: 2026
 editor: Shimon Shlomo Springer
 translator:
-cover:
+cover: /assets/images/covers/moadim-in-america-rosh-hashana.jpg
 status: Published
 # ---- Print edition (Amazon KDP) ----
 online: true                      # false = print-only, no text in the online library

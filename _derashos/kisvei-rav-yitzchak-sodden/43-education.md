@@ -1,0 +1,71 @@
+---
+title: "Education"
+hebrew_title: "חנוך"
+book: "kisvei-rav-yitzchak-sodden"
+order: 43
+part: "Part Three: Toldos Yitzchak, Part II (1924)"
+parsha: 
+moed: 
+occasion: 
+subjects: ["Parents & Children", "Youth & Education"]
+---
+*Chinuch*
+{: .center}
+
+*When the Holy One, blessed be He, wished to give the Torah to Israel, He said to them: Will you accept My Torah? They said to Him: Yes. He said to them: Give Me guarantors that you will fulfill it. They said to Him: Avraham, Yitzchak and Yaakov will be guarantors. He said to them: Your fathers themselves need guarantors … They said to Him: Our children will be guarantors for us. Immediately the Holy One, blessed be He, accepted them and gave the Torah to Israel, as it is said, "Out of the mouth of babes and sucklings You have founded strength"*[^347] *— and "strength" is nothing but Torah, as it is said, "Hashem will give strength to His people."*[^348][^349]
+
+When God, blessed be He, wished to give the Torah to the Jews, He said to them, "Will you take My Torah?" They answered, "Yes." God, blessed be He, said to them, "Give Me guarantors who will vouch that you will fulfill the Torah." The Jews said, "Avraham, Yitzchak and Yaakov will be our guarantors." God, blessed be He, said, "Your forefathers themselves also need guarantors," etc. The Jews said to God, blessed be He, "Our children will be our guarantors"; and God, blessed be He, accepted the guarantors and gave the Torah to the Jews, etc.
+
+Dear Jews! In this sermon or discourse I wish to speak to you about the principal thing in our life as a spiritual people with a Torah of holy ideals \[⁨אידעאלען⁩\], and that is the endurance, the existence \[⁨עקזיסטענץ⁩\], of our people Israel. I mean the matter of *chinuch* — educating our sons and daughters in the way of Torah and mitzvah, so that they grow up truly faithful followers of their parents, who learned from their parents, back to our father Avraham, peace be upon him. And above all, in this land of America the question of *chinuch* is the most important in Jewish life. For we know from facts \[⁨פאקטען⁩\] that, because of our many sins, a very large percentage \[⁨פראצענט⁩\] of our Jewish children know nothing of any Jewish education, because they attend no yeshivah, no Talmud Torah, no *cheder*; and even at home they do not learn. And such children know nothing of Torah and cannot even \[read\] a word of Hebrew; and there are also such as do not even know the shapes of the *alef-beis*. What sort of Jews can they be? And how can we expect them to be truly faithful Jews? They are not to blame that they do not know and do not understand what Jews and Judaism mean. Ignorance brings it about that they do not even know the difference between Jews and, to distinguish, other peoples, between our Torah and, to distinguish, other literatures \[⁨ליטעראטורען⁩\].
+
+And the question is: who is to blame that so great a part of Jewish children receive no Jewish upbringing? The answer is a very simple one. At a time when we have, thank God, many yeshivos and Talmud Torahs and various *chadarim*, and a good part of these Torah institutions \[⁨אינסטיטוציעס⁩\] are of the best we can have, and a large part of Jewish children, thank God, learn there — may they multiply — and can also learn quite well, and grow up truly good Jews — this is a proof that one can indeed teach children, if only one wishes. Therefore the blame for the children who do not learn lies on their parents. The parents — the rich, the businessmen \[⁨ביזנעסלייט⁩\] — are busy making money and getting rich, and they neglect giving the children a Jewish upbringing; and the poor, the workers, are busy with their work, making a living for the body, and forget that one must also feed the children with spiritual food for their souls.
+
+And just as in the matter of *chinuch* the parents are to blame who neglect and entirely forget that upon them lies a holy duty to educate their children — as our holy Torah commands us, *And you shall teach them diligently to your children, and shall speak of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise up*[^350] — you shall learn with your children and speak to them when you are at home, when you go on the way, when you lie down and when you get up; that is, you shall always learn with your children and educate them in Torah and in mitzvos — so too the parents are to blame who themselves do not keep the holy Torah. And although they send their children to learn in yeshivos, in Talmud Torahs and so on, the children's learning can make no impression on them, and they cannot grow up truly good Jews. Why? Because they see a tremendous contrast \[⁨קאנטראסט⁩\] between their *cheder* and their home. In *cheder* they learn in the Torah that one must be good Jews and scrupulous in mitzvos — not only to learn, but actually to fulfill what one learns; and at home they see that their own parents do not keep the Torah and do not fulfill the mitzvos.
+
+Imagine: the child learns that Shabbos is a holy day and that one may not do any work on Shabbos, and likewise on Yom Tov; and when he comes home he sees how his mother cooks and bakes and does all the weekday work, and his father does business or works on Shabbos and Yom Tov exactly as the whole week. Or the child becomes bar mitzvah and must begin to fulfill the mitzvah of tefillin; and the rebbe in *cheder* teaches him all the laws of tefillin; and when the child becomes bar mitzvah, the first few days he puts on tefillin and prays — then he takes a look, and his father does not put on tefillin and does not pray; so why should he do it?
+
+Once, on the eve of Pesach, a boy came to me as his father's agent to hand over the *chametz*, and I asked him, "Are you already bar mitzvah?" He looks at me and does not know what to answer. I take a pair of tefillin and show him, \[and ask\] whether he puts them on every day. He answers me, no. I ask him, "How old are you?" He answers me that he is sixteen years old. I ask him, "How is it that you are not yet bar mitzvah?" He answers me in all innocence: "Well, what of it that I am sixteen years old? My father is already forty years old and is also not yet bar mitzvah."
+
+I think, dear readers, that you understand quite well the answer of this American boy: the father does not put on tefillin and does not pray, so how should the son do it?
+
+At the giving of the Torah the Jews said, *All that Hashem has spoken we will do and we will hear*[^351] — that is, everything God has spoken we will do and listen to. From the fact that they said first "we will do" and afterwards "we will hear," we see that the main thing is the "we will do": one must fulfill what one learns. And when the child sees the "we will do" in his parents, then there will be "we will hear": he will listen to what is taught him; he will let himself be educated in Torah and in mitzvos.
+
+And do not say that the blame is not the parents', but that the land is to blame — that America is not for Torah and Judaism at all. That is a complete error. That excuse can hold only for one who wishes to throw off responsibility from himself. No, that is no excuse. The Torah tells us: *It is not in heaven*, etc., *neither is it beyond the sea … but the word is very near to you, in your mouth and in your heart, that you may do it*[^352] — the Torah is not up in heaven and not on the other side of the sea, so that you could not get to the Torah; rather the Torah is near you, in your mouth and in your heart, to fulfill it. God, blessed be He, gave the Torah in the wilderness, not in the Land of Israel; and from the wilderness the Torah went along with the Jews everywhere they went. When they went into their home, the Land of Israel, the Torah went along. When they went into exile, the Torah went along. And the Torah was not given in the Land of Israel, when the Jews already had a land and a peaceful home, but in the wilderness, in such a place where the Jews as yet had nothing at all; and then, as soon as they wished, they took the Torah and fulfilled the mitzvos. And how can we say that the Torah is not for American children but only for Europe and the Land of Israel?
+
+As a bar mitzvah boy not long ago preached in a synagogue, at his bar mitzvah, that in America one need not keep the Torah with all the mitzvos, because here there is no time for that. This terrible and horrifying sermon of this "bar mitzvah" cost the life of the rabbi of that synagogue, who was a great Torah scholar and a righteous man. Hearing the speech of the bar mitzvah, he went up onto the *bimah* with all his strength and the holy fire of his pure heart, and cried out to the "bar mitzvah boy": "No! You are false in your speech! The Torah was given for America too, not only for Europe and the Land of Israel!" More he could not utter. He fell beside the holy Ark and died. His holy heart could not bear hearing such words from a bar mitzvah boy. Woe! What happens in this land! And who is to blame for this? I must say once more that the parents are to blame. The bar mitzvah boy did not, after all, speak his sermon out of his own head, but what his "rebbe" taught him. And why do the parents not take care that their child's rebbe be God-fearing, a Jew who himself believes in the Torah? And that boy's "rebbe" is an *apikores*, a denier of the Torah. How does one hand over a child into the hands of such a base creature, who does not believe in the Torah, and makes his sad living from the Torah? Beware of these false teachers! They make the children unhappy. Not only do they not learn with the children, they even plant heresy in the children, may the Merciful One save us.
+
+There are, thank God, in America too good yeshivos, Talmud Torahs and *chadarim* where our children can learn — such as the Yeshivas Rabbeinu Yitzchak Elchanan, the Yeshivas Rabbeinu Yaakov Yosef, the Yeshivas R. Chaim Berlin, the Yeshivas Torah Vodaas, the Yeshivas Tiferes Yerushalayim, the Yeshiva of Brooklyn, the Talmud Torah R. Yisrael Salanter (all in New York and Brooklyn), and many other good yeshivos, Talmud Torahs and good *chadarim*. But it is still too little; more is needed. In all regions yeshivos and Talmud Torahs must be built, and in all cities — everywhere Jews are found, they must have houses of education for their children, on the model of the Torah institutions mentioned above.
+
+The Gemara teaches us: *One who is accustomed to the lamp will have children who are Torah scholars*[^353] — whoever is accustomed and careful with the Shabbos lamp and the Chanukah lamp will have children who are Torah scholars. What is the thought behind this? We see, after all, that there are many parents who do keep the Shabbos candles and Chanukah candles, and they do not have children who are Torah scholars. But the thought is that besides the Shabbos candles and the Chanukah candles one must kindle yet another light too, and that is *For a mitzvah is a lamp, and Torah is light*,[^354] *The soul of man is the lamp of Hashem*.[^355] One must kindle the light of the Torah in the children, the light of the holy soul; then the children will grow up Torah scholars and honest Jews. And therefore the Gemara uses the expression *one who is accustomed*: that is, one must be accustomed — constantly, never ceasing to learn with the children. *One who is accustomed to the lamp* — he who is accustomed to kindling the light of the Torah in his children — *will have children who are Torah scholars*: they will be honest and good children.
+
+The Gemara also teaches us: *For the sin of neglecting Torah, children die while they are small*[^356] — because of the sin of not learning Torah, children die while they are still small. Why should the children die because their fathers will not learn the Torah? What are they guilty of? But the thought of this saying is as I will explain. There is a death in which a person dies and his body returns to the earth from which it comes, just as his soul returns to where it was taken from. And there is a death in which one is dead while still alive, as *the wicked in their lifetime are called dead*[^357] — the wicked, even in their lifetime, are also like the dead.
+
+And this is the thought of this saying: *For the sin of neglecting Torah* — when the parents neglect Torah, neither learning themselves nor letting their children learn — *children die*: their children die off, that is, spiritually, without Torah and without manners; *while they are small* — while they are still small they are already spoiled, because they learn from their fathers.
+
+And now we will come to the Midrash with which I began my sermon. At the time when God, blessed be He, wished to give the Torah to the Jews, He asked them for guarantors who would vouch for the Torah, that they would fulfill it. The Jews wished to give as guarantors their forefathers, Avraham, Yitzchak and Yaakov. And God said, "Your forefathers themselves also need guarantors" — that is, God did not wish to accept the forefathers as guarantors. First, because He also had complaints against them; and second, God wished to have guarantors for the future, that they would fulfill the Torah, and these guarantors must themselves also be of the future. And therefore, when the Jews said, "Our children will be our guarantors," God, blessed be He, immediately accepted them as the right guarantors and gave the Torah to the Jews.
+
+Therefore, dear Jews, if we wish to uphold Judaism with the Torah, so that we may be assured of a good future, we must educate our children, our sons and daughters, in the way of Torah and mitzvah. And in the merit of the holy Torah we will merit the complete redemption, and there will be fulfilled *for out of Zion shall go forth Torah, and the word of Hashem from Yerushalayim*.[^358] Amen and amen.
+
+[^347]: Tehillim 8:3.
+
+[^348]: Tehillim 29:11.
+
+[^349]: Midrash Tanchuma, Vayigash 2; cf. Shir HaShirim Rabbah 1:4. The print also cites Midrash Tehillim 8, where the passage was not located \[?\].
+
+[^350]: Devarim 6:7.
+
+[^351]: Shemos 24:7.
+
+[^352]: Devarim 30:12–14.
+
+[^353]: Shabbos 23b.
+
+[^354]: Mishlei 6:23.
+
+[^355]: Mishlei 20:27.
+
+[^356]: Shabbos 32b.
+
+[^357]: Berachos 18b.
+
+[^358]: Yeshayahu 2:3.

@@ -359,3 +359,15 @@ figcaption { font-size: .8rem; color: var(--ink-soft); font-style: italic; }
 @media (max-width: 600px) { .dedication { display: block; } .ded-part { display: block; } .ded-comma { display: none; } }
 
 .rv-aka { margin: -.2rem 0 .4rem; color: var(--ink-soft); font-style: italic; }
+
+/* Book parts and translated-text formatting */
+.part-sub { margin: 1.6rem 0 .3rem; font-variant: small-caps; letter-spacing: .04em; color: var(--ink-soft); }
+.prose .center { text-align: center; }
+.prose .right { text-align: right; }
+.prose .verse-he { font-family: var(--hebrew); direction: rtl; text-align: center; font-size: 1.3rem; font-weight: 600; margin: 1.6rem 0 .3rem; }
+.prose .verse-en { text-align: center; font-style: italic; margin-top: 0; }
+.prose p.he { text-align: right; font-size: 1.12rem; }
+.prose table.bilingual { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .97rem; }
+.prose table.bilingual td { vertical-align: top; padding: .25rem .6rem; border-bottom: 1px solid var(--rule); width: 50%; }
+.prose table.bilingual td.he { text-align: right; font-size: 1.08rem; }
+.prose h3 { margin-top: 1.6rem; }

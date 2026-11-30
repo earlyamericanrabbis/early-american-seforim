@@ -3,6 +3,10 @@ layout: default
 ---
 {%- if page.rabbi -%}{%- assign rabbi = site.rabbis | where: "slug", page.rabbi | first -%}{%- else -%}{%- assign rabbi = nil -%}{%- endif -%}
 {%- assign items = site.derashos | where: "book", page.slug | sort: "order" -%}
+{%- comment -%} A long introduction (forewords, approbations) goes after the Contents {%- endcomment -%}
+{%- assign intro_after = false -%}
+{%- if page.anthology or content.size > 4000 -%}{%- if items.size > 0 -%}{%- assign intro_after = true -%}{%- endif -%}{%- endif -%}
+{%- if page.anthology -%}{%- assign intro_after = true -%}{%- endif -%}
 <article class="book">
   <p class="crumbs"><a href="{{ '/books/' | relative_url }}">Books</a> ›</p>
 
@@ -45,9 +49,14 @@ layout: default
   {% endif %}
   {% endif %}
 
+  {%- assign lede_part = content -%}{%- assign rest_part = "" -%}
+  {%- if intro_after and content contains "<h2" -%}
+    {%- assign lede_part = content | split: "<h2" | first -%}
+    {%- assign rest_part = content | remove_first: lede_part -%}
+  {%- elsif intro_after -%}{%- assign lede_part = "" -%}{%- assign rest_part = content -%}{%- endif -%}
   {% unless page.anthology %}
   <section class="prose">
-    {{ content }}
+    {{ lede_part }}
   </section>
   {% endunless %}
 
@@ -83,17 +92,23 @@ layout: default
         {%- if forloop.last %}</ol>{% endif -%}
       {% endfor %}
     {% else %}
+    {%- assign last_part = "" -%}
     <ol class="toc">
       {% for d in items %}
+      {%- assign this_part = d.part | default: "" -%}
+      {%- if this_part != last_part -%}
+        </ol>{% if this_part != "" %}<h3 class="part-sub">{{ this_part }}</h3>{% endif %}<ol class="toc" start="{{ forloop.index }}">
+        {%- assign last_part = this_part -%}
+      {%- endif -%}
       <li><a href="{{ d.url | relative_url }}">{{ d.title }}</a>{% if d.hebrew_title %} <span class="he">{{ d.hebrew_title }}</span>{% endif %}
-        {% if d.parsha or d.occasion %}<span class="meta">{{ d.parsha | join: ", " }}{% if d.parsha and d.occasion %} · {% endif %}{{ d.occasion | join: ", " }}</span>{% endif %}</li>
+        {% if d.parsha or d.occasion or d.moed %}<span class="meta">{{ d.parsha | join: ", " }}{% if d.parsha and d.moed %} · {% endif %}{{ d.moed }}{% if d.occasion %}{% if d.parsha or d.moed %} · {% endif %}{{ d.occasion | join: ", " }}{% endif %}</span>{% endif %}</li>
       {% endfor %}
     </ol>
     {% endif %}
 
-    {% if page.anthology %}
+    {% if intro_after %}
     <section class="prose foreword">
-      {{ content }}
+      {% if page.anthology %}{{ content }}{% else %}{{ rest_part }}{% endif %}
     </section>
     {% endif %}
 
