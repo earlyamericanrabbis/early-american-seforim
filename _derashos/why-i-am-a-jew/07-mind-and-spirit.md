@@ -1,0 +1,78 @@
+---
+title: "Mind and Spirit"
+book: "why-i-am-a-jew"
+order: 7
+parsha: 
+moed: 
+occasion: 
+subjects: ["Emunah"]
+---
+EMETH, the Hebrew word for truth, is according to the rabbis, the seal of God. The three letters, which spell the word are Aleph, Mem, Tav, the first, the middle and the last letters of the Hebrew alphabet. The lesson is clear, say the rabbis, from beginning to end all must be truth and the quest of truth. Judaism does not conflict with reason. Unlike religions which are overwhelmingly speculative and transcendental, and unlike creedal religions which demand that belief override all mental questioning, Judaism allows and indeed calls for open-minded inquiry. Moses Mendelssohn (1729–1786)[^8] emphasized that its primary teachings not only can be understood by the human mind but they can also be attested by it. Six centuries earlier Moses Maimonides had said that one should never abandon reason. In Judaism there is no dualism of faith and reason in warring antinomy. The Bible asks for a thoughtful, not an unquestioning, faith. As we have seen, the Books of Job and Ecclesiastes included in the Bible as part of the faith of the Jew, establish man’s right to apply brave inquiry to all the questionings that may come to his soul. The summons of the Bible is less a call to believe in dogmas than it is a command to know, understand, and act. Of old, Rabbi Eleazar ben Azaryah epigrammatically declared that where there is no knowledge there is no understanding, and where there is no understanding there is no knowledge. There were three reasons which made Einstein declare that he was thankful to be heir to the Jewish tradition. The first was its love of justice, and the second the desire for personal independence. The third was the pursuit of knowledge for its own sake. The great rabbinic scholar Elijah Gaon (1720–1797) said that were all the teachings of the Torah to be miraculously revealed to him it would not make him happy, because it is the effort of study which gives to knowledge its worth, and it is study of the Torah which brings out the value of its practise.
+
+The very word Torah, it has been pointed out, means guidance, instruction, teaching. Three times a day in his basic prayer, the Amidah, the Jew prays for knowledge, understanding, and enlightenment. Each morning in the prayer leading up to his fundamental declaration of faith in the one God he asks that he may have a heart of understanding and discernment so that he may hearken to the teachings of the Torah and learn and transmit them. Rabbi Simeon, son of Rabban Gamliel, said that not learning but doing is the essential. Under the vindictive edicts of the Roman emperor Hadrian which made the public observance of many a Jewish ritual law subject to the severest punishments, even death, the rabbis in solemn secret conclave discussed whether the first essential was study of the Torah or religious ritual practise. Some not unexpectedly said that practise must be given preference. But Rabbi Akiba took the stand that study of the Torah is ultimately the more important. The final decision of the rabbis agreed with him, for ignorance can make practise a meaningless automatism, whereas study tends to encourage action and give ever deeper meaning to religious practise.
+
+Knowledge is power. It has given man undreamed of mastery over the physical world. When soulless it begets brute force, techniques of war, and ability to wreak colossal evil. Therefore the passionate insistence of Judaism has been to bind knowledge with reverence for God, giving man power to do prodigious good by transforming his knowledge into wisdom.
+
+Centuries ago Rabbi Eleazar ben Azaryah declared that where there is no wisdom there is no reverence, and where there is no reverence there is no wisdom. The Book of Proverbs (3:13–18) forthrightly proclaims that “*happy is the man who finds wisdom and the man who gets understanding . . . all the things you can desire are not to be compared with it. Length of days is in its right hand, in its left hand are riches and honor. Its ways are ways of pleasantness, and all its paths are peace. It is a tree of life to those who lay hold on it, and happy is everyone who holds fast.*” Repeatedly the Bible asserts that “*the beginning of wisdom is reverence for God*” (Tehillim 111:10; Mishlei 1:7, 9:10; Iyov 28:28; Koheles 12:13). In the Bible and in Judaism wisdom is a moral term. Mysticism and rationality in religion are reciprocals that should mutually control one another. As a religious faith Judaism has held itself clear of extravagant emotionalism through a balancing emphasis on the intellect expressing itself in study and learning. The literacy of the Jewish people made available not only to the rabbi but to every individual the study of the Bible and its derivative literature. Readings from the Bible are central in all important synagogue services. The prayer book itself contains many extracts from rabbinic writings. The Book of Proverbs declares that (8:35) “*he who turns away his ear from hearing Torah, even his prayer is an abomination,*” while he who finds God through knowledge finds life.
+
+However, there are limits to knowledge. Moses was dramatically taught that one cannot see God face to face (Shemos 33:18–23). The Talmud relates that the Roman Emperor Hadrian scorning the Jewish faith asked Rabbi Joshua ben Hananyah to show him God. The rabbi replied, “Look at the sun,” to which the emperor replied, “That is impossible.” “If, then,” retorted the rabbi, “you cannot look upon one of God’s servants, how can you hope to see God face to face?”
+
+God is the infinite cosmic God. The desire to understand the mysteries of this universe which modern man associates with the scientific mind of the Keplers, the Newtons and the Einsteins of history, is an expression of man’s faith in the rationality of the world. In the Bible, and especially in its Wisdom literature, we find eloquent examples of the inquiring mind. The frontiers of human perception were challengingly expressed in the Book of Job (11:7, 8): “*Can you find out the deep things of God, can you attain to the purposes of the Almighty? High as heaven, what can you do? Deeper than the nether world, what can you know?*” The Bible is not a textbook of cosmology, geology, biology, or any other science. Yet in setting up religious regulations for living it draws on many confirmed scientific facts. Thus the Torah goes into precise detail about such matters as eugenic marriage controls, the institution of quarantine, and the treatment of skin diseases. The rabbinic development of the Biblical code continued the synthesis of science and religion. It probed deeply into anatomy in formulating the laws governing food. It drew on botany and agronomy in its agricultural legislation. It explored physiology and medicine in laying down laws of health. It necessarily delved deeply in astronomy and mathematics in determining the Jewish calendar. All this conscientious work in the field of science was done in the name of religion. Rabbi Eleazar Hisma roundly declared that astronomical and mathematical computations are incidental to religious learning. In the Talmud it is said that one who has the opportunity of studying astronomy and who does not take advantage of it is sinning by shutting his eyes to a recognition of God’s creative work in the universe. It is a religious duty frankly and freely to search for truth, the seal of God.
+
+Maimonides who lived in the dark era of the Middle Ages frankly declared that one who wishes to attain human perfection must in the first place study logic. Then one must study mathematics, then physics, and finally metaphysics. In this way, he held, one will come to his religion through all the tests of reason. Similarly Bahya ibn Pakuda in the eleventh century summed up this point of view in the following words: “*The noblest of the gifts which God bestowed on His human creatures . . . is Wisdom. This constitutes the life of their spirit . . . Wisdom falls into three divisions. The first division is the science of created things . . . This deals with the essential and accidental properties of material bodies. The second division consists of the ancillary sciences, such as arithmetic, geometry, astronomy, or music. The third department . . . treats of the knowledge of God, blessed be He, and of the knowledge of His law and so forth. All the sciences are gates which the Creator has opened to rational beings through which they may attain to a comprehension of religion and of the world.*”[^9]
+
+By itself science as we use the term today does not give a complete picture of reality. It is concerned with describing material processes and physical facts rather than with their potential meaning and value in human life. It may usefully focus attention on man’s bodily kinship with the ape, or it may present man in geological time as a speck of dust momentarily flashing in the sunshine. The ever-growing value of science when applied in technology can by itself neither assure human progress nor give to life meaning and purpose. Invaluable as is psychology, it has little to say about man’s spiritual aspirations. Science cannot comfort in sorrow, or feelingly interpret the good, the beautiful, joy, sorrow, love, and faith. Einstein affirmed that science without religion is lame, religion without science is blind. Science by itself can teach man to fly and can wipe out diseases; but science by itself without the complement of religion can also wipe out man with poison gas and atomic bombs. The very opening chapter of the Bible sets man into perspective in the universe of science. He figures as the climax of physical creation.
+
+“*When I behold Thy heavens, the work of Thy fingers, the moon and the stars which Thou hast established, what is frail man that Thou art mindful of him, the son of man that Thou takest thought of him? Yet Thou hast made him but little less than divine, and dost crown him with glory and majesty*” (Tehillim 8:4-6).
+
+In Judaism science and religion are in harmonious synthesis as complementary aspects of the quest of truth in a unitary concept of life. Corollary to the oneness of God is the unity of the universe, the human mind, and the forces that move man’s spirit. Every aspect of life, and science is but one of them, makes its contribution to the whole, of which the moving spirit is the one God. The totality of existence is a unity full of significance. The farthest vision of science cannot see beyond God. The Psalmist realized this when he exclaimed (139:7-10), “*Whither can I go from Thy spirit? Or whither can I flee from Thy presence? If I ascend unto heaven, Thou art there. Or if I make the netherworld my bed, lo, Thou art there. Were I to take wings with the morning’s light or dwell in the uttermost parts of the west, also there Thy hand would lead me, Thy right hand would hold me.*” A scoffing questioner came to Rabbi Meir and asked him how it was possible for this God who fills heaven and earth to have revealed Himself to Moses within the narrow confines of the tabernacle. In reply Rabbi Meir took two mirrors, one large and one small, and showed his questioner how he could be seen in both of them. He is the God who “*dwells in the high and holy place, and also with him who is of contrite and humble spirit*” (Yeshayhu 57:15).
+
+A world of science alone would indeed be bleak. Life if appraised by reason alone would be coldly colorless. If one were to look on life only through rationalistic eyes, he would hardly be responsive to such transcendent spiritual calls as that of love. With all its rationalistic realism and insistence on thinking and free inquiry, Judaism has never sunk into scholasticism. It is organically and inseparably permeated with faith and emotion.
+
+This emotion sometimes soars into the transcendentalism of Cabbalistic rapture and ecstasy. The mysticism of the Cabbalah, “tradition lore,” came to high expression in Safed in the Holy Land in the sixteenth century. Its most popular outpouring came in the eighteenth century in Eastern Europe as a result of the influence of the sensitively devout soul of Israel Baal Shem Tov. He brought the joyous light and glamor of mystic faith to many of the humble and poor masses. He said that if not everyone could be learned, everyone could be pious. The learned, taking refuge in absorbing Talmudic study, often were able to find in it forgetfulness of the dreary sordidness and physical wretchedness in which they were plunged. Israel Baal Shem Tov’s Hasidism, “pietism,” with its emphasis on joy, love, religious enthusiasm and mystic communion with God, opened the heavens and illuminated and exalted the simplest of men. The Hasidic element in Judaism emphasizes contemplative devotion and enthusiasm in prayer. It stresses that religious ritual must never be allowed to become a mechanical exercise; it must always be an aspiration to bring finite man into closer relation with the infinite God.
+
+Characteristic of this is the song affectionately known by the name of A Dudale.[^10]
+
+*Lord of the universe,*
+
+*I would sing You a song.*
+
+*Where can I find You,*
+
+*And where can I not find You?*
+
+*Wherever I go there are You,*
+
+*Wherever I stay there are You,*
+
+*Only You, You, You, You.*
+
+*If good comes, there are You,*
+
+*And if, Heaven forfend, trouble comes,*
+
+*There are You, You, You, You, You.*
+
+*You are, You were, You will be,*
+
+*You, You, You.*
+
+*In heaven and on earth, there are You,*
+
+*On high, below, there are You, You, You, You, You, You.*
+
+*Wherever I may go,*
+
+*There are You.*
+
+Hasidism emphasizes that religion must not be chillingly solemn. It must be joyous and characterized by good cheer. Sorrow darkens the soul. Therefore worship must not be preoccupied with the thought of fear and sin; it can be expressed through blissful song, and even the rhythmic lilt of dance-like movements.
+
+This emotional emphasis complements the intellectual emphasis in Judaism. Because of a happy balance between these two, Judaism knows nothing of either dervish-like frenzy or Yogi-like disciplinary austerity and exercises in posture, abnormal regulation of breathing, fasting, and self-hypnotism. It has never given itself to world-fleeing rapt contemplation in the effort to attain a trancelike ecstasy with utter apathy and indifference to pleasure or pain and all human desires and happenings. In Jewish life faith must be controlled by reason, while reason must be illuminated by faith. The truest wisdom is what the Bible calls wisdom of the heart.
+
+Honoring equally mind, spirit, and soul, harmoniously united in communion with God, Judaism has given me guidance, strength, and light when in the world in which we live questionings have been deepest. I am grateful for my faith in which peace of soul and peace of mind are one.
+
+[^8]: **Moses Mendelssohn** (1729 –1786) was a German-Jewish philosopher and theologian. His writings and ideas on Jews and the Jewish religion and identity were a central element in the development of the *Haskalah*, or 'Jewish Enlightenment' of the eighteenth and nineteenth centuries. Born to a poor Jewish family in Dessau, Principality of Anhalt, and originally destined for a rabbinical career, Mendelssohn educated himself in German thought and literature. Through his writings on philosophy and religion he came to be regarded as a leading cultural figure of his time by both Christian and Jewish inhabitants of German-speaking Europe and beyond.
+
+[^9]: Chovos HaLevavos - Pesicha
+
+[^10]: "A Dudele" is a famous mystical Hasidic prayer-song attributed to Rabbi Levi Yitzhak of Berditchev (1740–1809)
