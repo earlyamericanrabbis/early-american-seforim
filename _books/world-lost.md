@@ -7,7 +7,7 @@ printed:
 year: 
 editor: 
 translator: 
-cover: 
+cover: /assets/images/covers/world-lost.jpg
 status: "Published"
 # ---- Print edition (Amazon KDP) ----
 online: true                      # false = print-only, no text in the online library
